@@ -1,0 +1,21 @@
+Live KIT
+
+Websocket URL - wss://testbackend-hwhzydpu.livekit.cloud
+Api Key - APIvgmHUgXfs9Ga
+API Secret - 9ckdRRvT3kfYdH5ZHXGsIIakzfnwba6EJKqKmADV5pI
+
+Environmental Variables
+LIVEKIT_URL=wss://testbackend-hwhzydpu.livekit.cloud
+LIVEKIT_API_KEY=APIvgmHUgXfs9Ga
+LIVEKIT_API_SECRET=9ckdRRvT3kfYdH5ZHXGsIIakzfnwba6EJKqKmADV5pI
+
+TAVUS
+
+API Key - 9af830556fe54a44abf9c58773c26bbc
+Persona ID  - p1b06420cfdc
+Replica ID - r6ae5b6efc9d
+
+# OLD CREDENTIALS (DEPRECATED - DO NOT USE)
+# WEBSOCKET_URL=wss://realtime-digital-learning-yxos5etj.livekit.cloud
+# API_KEY=APIJQXfwUTk3nzJ
+# API_SECRET=6jwOylAei8rvJTzrgsAWefMdTqDc7RAj6a3V3zsyvSvA

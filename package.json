@@ -1,0 +1,43 @@
+{
+  "name": "livekit-tavus-bridge",
+  "version": "1.0.0",
+  "description": "Real-Time AI Interviewer using LiveKit and Tavus",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "cvi": "node --watch server-cvi.js",
+    "react:start": "vite",
+    "react:build": "vite build"
+  },
+  "keywords": [
+    "livekit",
+    "tavus",
+    "ai-interviewer",
+    "real-time",
+    "websocket",
+    "video"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@livekit/components-react": "^2.9.17",
+    "@livekit/components-styles": "^1.2.0",
+    "@vitejs/plugin-react": "^5.1.2",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "livekit-client": "^2.16.1",
+    "livekit-server-sdk": "^0.5.0",
+    "node-fetch": "^3.3.2",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "vite": "^7.3.0"
+  },
+  "devDependencies": {
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
